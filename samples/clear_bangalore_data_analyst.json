@@ -1,0 +1,228 @@
+{
+  "headline": "Data Analyst Hiring Landscape in Bangalore",
+  "market_summary": "Employers published 39 job postings for Data Analyst roles in Bangalore, drawing from a pool of 63 total available candidates.",
+  "compensation_summary": "The median salary for these positions is \u20b912.8L per year, with an interquartile range of \u20b99.8L \u2013 \u20b914.9L per year. Salary information is included in 10.3% of the analyzed job postings.",
+  "skills_summary": "Technical requirements center on SQL, Power BI, DAX, Power Query, UPI, Databricks, SAP, and Apache Spark.",
+  "first_move": "Review the hiring activity at Eurofins GSC IT DC, Smiths Detection, and Euromonitor to align with current recruitment volume.",
+  "suggested_title": "Data Analyst",
+  "salary_band": "\u20b99.8L \u2013 \u20b914.9L per year",
+  "lead_skills": [
+    "SQL",
+    "Power BI",
+    "DAX",
+    "Power Query",
+    "UPI"
+  ],
+  "insights": [
+    {
+      "title": "Market volume & title match",
+      "text": "63 listings found; 39 analysed (63.5% passed the title gate).",
+      "confidence": "High",
+      "n_postings": 39,
+      "evidence_ids": [
+        "5969568911",
+        "5983734064",
+        "5987233012",
+        "5996767200",
+        "5988869393"
+      ]
+    },
+    {
+      "title": "Employer-disclosed compensation",
+      "text": "Median \u20b912.8L per year (IQR \u20b99.8L \u2013 \u20b914.9L per year) across 4 disclosed postings.",
+      "confidence": "Low",
+      "n_postings": 4,
+      "evidence_ids": [
+        "5987233012",
+        "5964494066",
+        "5997996462",
+        "5967974292"
+      ]
+    },
+    {
+      "title": "Top concrete skills",
+      "text": "Leading tools: SQL (3), Power BI (2), DAX (1).",
+      "confidence": "Low",
+      "n_postings": 3,
+      "evidence_ids": [
+        "5983734064",
+        "5996767200",
+        "6000805227"
+      ]
+    }
+  ],
+  "stats": {
+    "n_postings": 39,
+    "raw_fetched_count": 63,
+    "title_gate_pct": 63.5,
+    "total_available": 63,
+    "country_code": "in",
+    "currency": "INR",
+    "salary_unit": "\u20b9 LPA",
+    "disclosed_count": 4,
+    "predicted_count": 0,
+    "disclosure_pct": 10.3,
+    "median_salary": 12.8,
+    "iqr_low": 9.8,
+    "iqr_high": 14.9,
+    "iqr_range": "\u20b99.8L \u2013 \u20b914.9L per year",
+    "confidence": "High",
+    "salary_confidence": "Low",
+    "outlook": "Favourable",
+    "outlook_reason": "Demand-side proxy: manageable employer competition relative to volume.",
+    "api_failed": false,
+    "top_companies": [
+      [
+        "Eurofins GSC IT DC",
+        3
+      ],
+      [
+        "Smiths Detection",
+        2
+      ],
+      [
+        "Euromonitor",
+        2
+      ],
+      [
+        "Time Hack Consulting",
+        1
+      ],
+      [
+        "Fam",
+        1
+      ]
+    ],
+    "evidence_posting_ids": [
+      "5969568911",
+      "5983734064",
+      "5987233012",
+      "5996767200",
+      "5988869393"
+    ],
+    "demand_evidence": [
+      {
+        "id": "5969568911",
+        "title": "Data Analyst",
+        "company": "Eurofins GSC IT DC",
+        "redirect_url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5983734064",
+        "title": "Data Analyst",
+        "company": "Smiths Detection",
+        "redirect_url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5987233012",
+        "title": "Sr. Data Analyst",
+        "company": "Time Hack Consulting",
+        "redirect_url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5996767200",
+        "title": "Senior Data Analyst",
+        "company": "Smiths Detection",
+        "redirect_url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5988869393",
+        "title": "Senior Data Analyst",
+        "company": "Eurofins GSC IT DC",
+        "redirect_url": "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=2389a9ab"
+      }
+    ],
+    "salary_evidence": [
+      {
+        "id": "5987233012",
+        "title": "Sr. Data Analyst",
+        "company": "Time Hack Consulting",
+        "redirect_url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5964494066",
+        "title": "Clinical Data Analyst",
+        "company": "HyrHub",
+        "redirect_url": "https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5997996462",
+        "title": "Senior Data Analyst",
+        "company": "Scripbox",
+        "redirect_url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=2389a9ab"
+      },
+      {
+        "id": "5967974292",
+        "title": "Business Analyst Data Analyst JobID JC0015828",
+        "company": "WLEN WorldJobs LLP",
+        "redirect_url": "https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=2389a9ab"
+      }
+    ]
+  },
+  "top_skills": [
+    [
+      "SQL",
+      3
+    ],
+    [
+      "Power BI",
+      2
+    ],
+    [
+      "DAX",
+      1
+    ],
+    [
+      "Power Query",
+      1
+    ],
+    [
+      "UPI",
+      1
+    ],
+    [
+      "Databricks",
+      1
+    ],
+    [
+      "SAP",
+      1
+    ],
+    [
+      "Apache Spark",
+      1
+    ],
+    [
+      "Python",
+      1
+    ],
+    [
+      "Power Platform",
+      1
+    ],
+    [
+      "Stripe",
+      1
+    ],
+    [
+      "Azure",
+      1
+    ]
+  ],
+  "evidence_posting_ids": [
+    "5969568911",
+    "5983734064",
+    "5987233012",
+    "5996767200",
+    "5988869393"
+  ],
+  "run_notes": [
+    "Resolved market country to IN.",
+    "Plan (approved): titles=['Data Analyst'], location=Bangalore, country=IN, window=30d, target=250.",
+    "Filtering: 63 fetched, 40 matched title, 1 duplicate removed, 39 analysed.",
+    "Salary basis: 4 postings with disclosed pay; 0 predicted salaries excluded.",
+    "Confidence thresholds: >=25 High, >=10 Medium, >=0 Low (salary downgraded 1 tier if IQR/median > 0.75).",
+    "Broadening: 0 broadening steps.",
+    "Source limitations: descriptions are truncated by Adzuna (skill shares are lower bounds); sample is top-ranked by Adzuna, not random."
+  ]
+}

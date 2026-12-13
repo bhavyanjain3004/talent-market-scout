@@ -1,0 +1,251 @@
+{
+  "headline": "Software Engineer Hiring Landscape in Texas",
+  "market_summary": "There are 247 active job postings for Software Engineers across 1,250 total opportunities in Texas. Elastic, DataAnnotation, and Apex Systems represent the primary hiring organizations.",
+  "compensation_summary": "The median salary for this role is $156k per year, with an interquartile range of $120k \u2013 $188k per year. Salary information is provided in 11.3% of analyzed listings.",
+  "skills_summary": "Technical requirements focus on Java, C++, Linux, AWS, and Python. Proficiency in SQL, Azure, and CI/CD pipelines also appears frequently in job descriptions.",
+  "first_move": "Candidates should prioritize demonstrating expertise in Java and C++ to align with current employer demand.",
+  "suggested_title": "Software Engineer",
+  "salary_band": "$120k \u2013 $188k per year",
+  "lead_skills": [
+    "Java",
+    "C++",
+    "Linux",
+    "AWS",
+    "Python"
+  ],
+  "insights": [
+    {
+      "title": "Market volume & title match",
+      "text": "1,250 listings found; 247 analysed (99.2% passed the title gate).",
+      "confidence": "High",
+      "n_postings": 247,
+      "evidence_ids": [
+        "5996272986",
+        "5996272974",
+        "5996272924",
+        "5996272946",
+        "5984561747"
+      ]
+    },
+    {
+      "title": "Employer-disclosed compensation",
+      "text": "Median $156k per year (IQR $120k \u2013 $188k per year) across 28 disclosed postings.",
+      "confidence": "High",
+      "n_postings": 28,
+      "evidence_ids": [
+        "5996272986",
+        "5996272974",
+        "5996272924",
+        "5996272946",
+        "5984561747"
+      ]
+    },
+    {
+      "title": "Top concrete skills",
+      "text": "Leading tools: Java (20), C++ (18), Linux (11).",
+      "confidence": "Medium",
+      "n_postings": 20,
+      "evidence_ids": [
+        "5996234281",
+        "6000488072",
+        "6000213353",
+        "5977571764",
+        "5989981226"
+      ]
+    }
+  ],
+  "stats": {
+    "n_postings": 247,
+    "raw_fetched_count": 250,
+    "title_gate_pct": 99.2,
+    "total_available": 1250,
+    "country_code": "us",
+    "currency": "USD",
+    "salary_unit": "$k/yr",
+    "disclosed_count": 28,
+    "predicted_count": 219,
+    "disclosure_pct": 11.3,
+    "median_salary": 156.1,
+    "iqr_low": 120.0,
+    "iqr_high": 188.0,
+    "iqr_range": "$120k \u2013 $188k per year",
+    "confidence": "High",
+    "salary_confidence": "High",
+    "outlook": "Hard to fill",
+    "outlook_reason": "Demand-side proxy: high listing volume with low pay transparency.",
+    "api_failed": false,
+    "top_companies": [
+      [
+        "Elastic",
+        36
+      ],
+      [
+        "DataAnnotation",
+        11
+      ],
+      [
+        "Apex Systems",
+        10
+      ],
+      [
+        "Harris",
+        10
+      ],
+      [
+        "Actalent",
+        8
+      ]
+    ],
+    "evidence_posting_ids": [
+      "5996272986",
+      "5996272974",
+      "5996272924",
+      "5996272946",
+      "5984561747"
+    ],
+    "demand_evidence": [
+      {
+        "id": "5996272986",
+        "title": "Confluent - Staff Software Engineer - Infrastructure",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272986?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=D0751045F091DA8EF7357088E0270AE12E888FC6"
+      },
+      {
+        "id": "5996272974",
+        "title": "Confluent - Staff Software Engineer - Infrastructure",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272974?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+      },
+      {
+        "id": "5996272924",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272924?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=A18AE50084588ED36079498DADB5866CC11AF90C"
+      },
+      {
+        "id": "5996272946",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272946?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+      },
+      {
+        "id": "5984561747",
+        "title": "Software Engineering Supervisor",
+        "company": "Powell Industries",
+        "redirect_url": "https://www.adzuna.com/land/ad/5984561747?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=132B1810F5F5D531AC3CF4C350210E2A38BD1D96"
+      }
+    ],
+    "salary_evidence": [
+      {
+        "id": "5996272986",
+        "title": "Confluent - Staff Software Engineer - Infrastructure",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272986?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=D0751045F091DA8EF7357088E0270AE12E888FC6"
+      },
+      {
+        "id": "5996272974",
+        "title": "Confluent - Staff Software Engineer - Infrastructure",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272974?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+      },
+      {
+        "id": "5996272924",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272924?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=A18AE50084588ED36079498DADB5866CC11AF90C"
+      },
+      {
+        "id": "5996272946",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "company": "IBM",
+        "redirect_url": "https://www.adzuna.com/land/ad/5996272946?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+      },
+      {
+        "id": "5984561747",
+        "title": "Software Engineering Supervisor",
+        "company": "Powell Industries",
+        "redirect_url": "https://www.adzuna.com/land/ad/5984561747?se=PGsvi8L28RGKs5293zvzEg&utm_medium=api&utm_source=2389a9ab&v=132B1810F5F5D531AC3CF4C350210E2A38BD1D96"
+      }
+    ]
+  },
+  "top_skills": [
+    [
+      "Java",
+      20
+    ],
+    [
+      "C++",
+      18
+    ],
+    [
+      "Linux",
+      11
+    ],
+    [
+      "AWS",
+      10
+    ],
+    [
+      "Python",
+      9
+    ],
+    [
+      "SQL",
+      7
+    ],
+    [
+      "Azure",
+      6
+    ],
+    [
+      "CI/CD",
+      6
+    ],
+    [
+      "Elasticsearch",
+      6
+    ],
+    [
+      "TypeScript",
+      5
+    ],
+    [
+      "React",
+      5
+    ],
+    [
+      "C",
+      5
+    ],
+    [
+      "dbt",
+      4
+    ],
+    [
+      "Kafka",
+      4
+    ],
+    [
+      "JavaScript",
+      3
+    ]
+  ],
+  "evidence_posting_ids": [
+    "5996272986",
+    "5996272974",
+    "5996272924",
+    "5996272946",
+    "5984561747"
+  ],
+  "run_notes": [
+    "Resolved market country to US.",
+    "Resolved market country to US.",
+    "Plan (approved): titles=['Software Engineer'], location=Texas, country=US, window=30d, target=250.",
+    "Clarifying Q&A: Asked 'Which kind of Engineer should I scout?' Answered 'Software Engineer'.",
+    "Filtering: 250 fetched, 248 matched title, 1 duplicate removed, 247 analysed.",
+    "Salary basis: 28 postings with disclosed pay; 219 predicted salaries excluded.",
+    "Confidence thresholds: >=25 High, >=10 Medium, >=0 Low (salary downgraded 1 tier if IQR/median > 0.75).",
+    "Broadening: 0 broadening steps.",
+    "Source limitations: descriptions are truncated by Adzuna (skill shares are lower bounds); sample is top-ranked by Adzuna, not random."
+  ]
+}
