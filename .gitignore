@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & Secrets
+.env
+
+# Local Adzuna Cache
+data/cache/*.json
+!data/cache/.gitkeep
+
+# OS & Assessment Docs
+.DS_Store
+*.pdf
