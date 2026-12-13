@@ -1,5 +1,5 @@
 # talent-market-scout
-LangGraph agent that clarifies hiring requests, fetches live Adzuna postings, and writes a traceable talent market brief. Built for Joveo's AI Enablement technical assessment.
+LangGraph agent that clarifies hiring requests, fetches live Adzuna postings, and writes a traceable talent market brief. Built for technical assessment.
 
 ## Architecture
 
@@ -25,3 +25,57 @@ flowchart TD
     merge --> brief
     brief --> END([END])
 ```
+## key decisions
+
+- **Math in Python, prose by LLM:** stats computes every number LLM only fills narrative around placeholders.
+- **Two HITL pauses before fetching:** Clarify vague inputs first, then approve the search plan before calling Adzuna.
+- **Pure `interrupt()` nodes:** Zero side effects before interrupt prevents duplicate run notes when LangGraph resumes.
+- **Union skill counting:** Match concrete tech aliases in Python first, then union with grounded LLM skills.
+- **Clean pay and title gating:** Exclude predicted salaries, normalize hourly/monthly pay, and match title phrases in order.
+- **Enforced tool calls & fast fail:** Correct drifted tool arguments automatically and skip broadening if Adzuna fails.
+
+## Features
+
+- **Smart query intake:** Resolves India (`₹ LPA`), US (`$k/yr`), and UK (`£k/yr`) markets without mixing currencies.
+- **Interactive clarification:** Pauses on generic roles or ambiguous cities and re-asks once on vague replies.
+- **Editable search plan:** Lets you review and tweak titles, location, date window, and target count.
+- **Auto-broadening & resilience:** Expands synonyms or scope on thin results and retries `429`/timeout errors cleanly.
+- **Parallel skill extraction:** Fans out batches via LangGraph Send and merges aliases into concrete tools.
+- **Evidence-backed brief:** Links every insight, confidence tag, and outlook directly to real Adzuna posting IDs.
+- **Streamlit UI & CLI:** Offers live progress streaming, collapsed posting inspection, and one-click JSON/Markdown export.
+
+## Local Setup
+
+```bash
+git clone https://github.com/bhavyanjain3004/talent-market-scout.git
+cd talent-market-scout
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+# Add GOOGLE_API_KEY, ADZUNA_APP_ID, ADZUNA_APP_KEY (and optional GROQ_API_KEY) to .env
+```
+
+**Run Streamlit UI:**
+```bash
+streamlit run app.py
+```
+
+**Run CLI:**
+```bash
+python run_cli.py --mode clear
+python run_cli.py --mode ambiguous
+python run_cli.py --query "Product Manager, London" --save samples/london_pm
+```
+## Sample Runs
+
+Real outputs generated via `run_cli.py --save` are committed in `samples/`:
+- **Clear run:** `samples/clear_bangalore_data_analyst.json` & `.md`
+- **Ambiguous run:** `samples/ambiguous_texas_engineer.json`, `.md`, & `_questions.md`
+
+## limitation
+- **Truncated descriptions:** Adzuna truncates job descriptions in search responses, so skill shares represent lower bounds.
+- **Non-random sample:** Adzuna returns top ranked listings (up to 250 per run), not a random sample, and total_available is a keyword upper bound.
+- **Demand-side outlook proxy:** Adzuna provides open listings rather than applicant/supply data, so the hiring outlook (`Favourable` / `Competitive` / `Hard to fill`) is a demand-side proxy.
+- **Supported markets:** Limited to India (`in`), United States (`us`), and United Kingdom (`gb`) currencies are never mixed or FX converted.
+- **In-memory persistence:** `MemorySaver` and `InMemoryStore` live in memory per process, so restarting the server clears saved preferences and checkpoints.
