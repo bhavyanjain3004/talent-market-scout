@@ -69,9 +69,12 @@ python run_cli.py --query "Product Manager, London" --save samples/london_pm
 ```
 ## Sample Runs
 
-Real outputs generated via `run_cli.py --save` are committed in `samples/`:
-- **Clear run:** `samples/clear_bangalore_data_analyst.json` & `.md`
-- **Ambiguous run:** `samples/ambiguous_texas_engineer.json`, `.md`, & `_questions.md`
+Real outputs generated via `run_cli.py --save` are in [`samples/`](https://github.com/bhavyanjain3004/talent-market-scout/tree/main/samples):
+
+- **Clear run (`Data Analyst, Bangalore`):**
+  - Brief: [Markdown](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/samples/clear_bangalore_data_analyst.md) · [JSON](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/samples/clear_bangalore_data_analyst.json) · [Questions](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/samples/clear_bangalore_data_analyst_questions.md)
+- **Ambiguous run (`Engineer, Texas` → `Software Engineer`):**
+  - Brief: [Markdown](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/samples/ambiguous_texas_engineer.md) · [JSON](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/samples/ambiguous_texas_engineer.json) · [Clarifying Q&A](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/samples/ambiguous_texas_engineer_questions.md)
 
 ## limitation
 - **Truncated descriptions:** Adzuna truncates job descriptions in search responses, so skill shares represent lower bounds.
@@ -79,3 +82,7 @@ Real outputs generated via `run_cli.py --save` are committed in `samples/`:
 - **Demand-side outlook proxy:** Adzuna provides open listings rather than applicant/supply data, so the hiring outlook (`Favourable` / `Competitive` / `Hard to fill`) is a demand-side proxy.
 - **Supported markets:** Limited to India (`in`), United States (`us`), and United Kingdom (`gb`) currencies are never mixed or FX converted.
 - **In-memory persistence:** `MemorySaver` and `InMemoryStore` live in memory per process, so restarting the server clears saved preferences and checkpoints.
+
+## Write-Up
+
+For a deeper look at the architecture, human-in-the-loop pauses, failure modes, and next steps, see [WRITEUP.md](https://github.com/bhavyanjain3004/talent-market-scout/blob/main/WRITEUP.md).
