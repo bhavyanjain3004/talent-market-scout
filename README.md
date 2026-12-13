@@ -1,4 +1,5 @@
 # talent-market-scout
+**Live App:** [talent-market-scout.streamlit.app](https://talent-market-scout-ipdjmrnksb7gomrkxanj7h.streamlit.app/)
 LangGraph agent that clarifies hiring requests, fetches live Adzuna postings, and writes a traceable talent market brief. Built for technical assessment.
 
 ## Architecture
